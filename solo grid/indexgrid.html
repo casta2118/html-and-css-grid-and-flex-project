@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Espacial con Grid</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: black;
+      color: white;
+    }
+
+    .contenedor {
+      display: grid;
+      grid-template-areas: 
+        "header header header"
+        "nav main aside"
+        "footer footer footer";
+      grid-template-columns: 1fr 2fr 1fr;
+      grid-template-rows: auto 1fr auto;
+      min-height: 100vh;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    header {
+      grid-area: header;
+      background: darkblue;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      grid-area: nav;
+      background: rgba(70,70,70,0.8);
+      padding: 20px;
+    }
+
+    main {
+      grid-area: main;
+      background: rgba(20,20,60,0.8);
+      padding: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 10px;
+    }
+
+    aside {
+      grid-area: aside;
+      background: rgba(80,30,30,0.8);
+      padding: 20px;
+    }
+
+    footer {
+      grid-area: footer;
+      background: darkslategray;
+      text-align: center;
+      padding: 15px;
+    }
+
+    main img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <header>
+      <h1>Exploración Estelar</h1>
+    </header>
+
+    <nav>
+      <ul>
+        <li>Inicio</li>
+        <li>Galería</li>
+        <li>Contacto</li>
+      </ul>
+    </nav>
+
+<main>
+  <img src="imagenes/ima 1.jpg" alt="espacio 1">
+  <img src="imagenes/ima 2.jpg" alt="espacio 2">
+  <img src="imagenes/img 3.jpg" alt="espacio 3">
+  <img src="imagenes/img  4.jpg" alt="espacio 4">
+  <img src="imagenes/img 6.jpg" alt="espacio 6">
+  <img src="imagenes/img 7.jpg" alt="espacio 7">
+  <img src="imagenes/img 8.jpg" alt="espacio 8">
+  <img src="imagenes/img 9.jpg" alt="espacio 9">
+</main>
+
+    <aside>
+      <h2>Datos curiosos</h2>
+      <p>¿Sabías que en el espacio no hay sonido porque no hay aire para transmitir las ondas?</p>
+    </aside>
+
+    <footer>
+      <p>© 2025 Exploración Espacial</p>
+    </footer>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+></div>
+
+
+
+
+  
+</body>
+</html>
